@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background: #001e4d;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.app {
+    background: #fff;
+    width: 90%;
+    max-width: 600px;
+    margin: 100px auto 0;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.app h1 {
+    font-size: 25px;
+    color: #001e4d;
+    font-weight: 600;
+    border-bottom: 1px solid #333;
+    padding-bottom: 30px;
+}
+
+.quiz {
+    padding: 20px 0;
+}
+
+.quiz h2 {
+    font-size: 18px;
+    color: #001e4d;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.btn {
+    background: #fff;
+    color: #222;
+    font-weight: 500;
+    width: 100%;
+    border: 1px solid #222;
+    padding: 10px;
+    margin: 10px 0;
+    text-align: left;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn:hover:not([disabled]) {
+    background: #222;
+    color: #fff;
+}
+
+.btn:disabled {
+    cursor: no-drop;
+}
+
+#next-btn {
+    background: #001e4d;
+    color: #fff;
+    font-weight: 500;
+    width: 150px;
+    border: 0;
+    padding: 10px;
+    margin: 20px auto 0;
+    border-radius: 4px;
+    cursor: pointer;
+    display: none;
+}
+
+.correct {
+    background: #9aeabc;
+}
+
+.incorrect {
+    background: #ff9393;
+}
+
+/* Mobile Responsive Styles */
+@media screen and (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    .app {
+        width: 95%;
+        margin: 50px auto 0;
+        padding: 20px;
+        border-radius: 8px;
+    }
+    
+    .app h1 {
+        font-size: 22px;
+        padding-bottom: 20px;
+    }
+    
+    .quiz {
+        padding: 15px 0;
+    }
+    
+    .quiz h2 {
+        font-size: 16px;
+    }
+    
+    .btn {
+        padding: 12px;
+        font-size: 14px;
+    }
+    
+    #next-btn {
+        width: 130px;
+        padding: 12px;
+        margin: 15px auto 0;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    body {
+        padding: 5px;
+    }
+    
+    .app {
+        width: 100%;
+        margin: 30px auto 0;
+        padding: 15px;
+        border-radius: 6px;
+    }
+    
+    .app h1 {
+        font-size: 20px;
+        padding-bottom: 15px;
+    }
+    
+    .quiz {
+        padding: 10px 0;
+    }
+    
+    .quiz h2 {
+        font-size: 15px;
+        line-height: 1.4;
+    }
+    
+    .btn {
+        padding: 10px 8px;
+        font-size: 13px;
+        margin: 8px 0;
+    }
+    
+    #next-btn {
+        width: 120px;
+        padding: 10px;
+        font-size: 14px;
+    }
+}
+
+/* Small phones */
+@media screen and (max-width: 320px) {
+    .app h1 {
+        font-size: 18px;
+    }
+    
+    .quiz h2 {
+        font-size: 14px;
+    }
+    
+    .btn {
+        font-size: 12px;
+    }
+    
+    #next-btn {
+        width: 100px;
+        font-size: 13px;
+    }
+}
